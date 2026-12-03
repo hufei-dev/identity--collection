@@ -5,6 +5,7 @@
   "versionName": "1.0.0",
   "versionCode": 100,
   "vueVersion": "2",
+  "transformPx": false,
   "locale": "zh-Hans",
   "uniStatistics": { "enable": false },
   "mp-weixin": {
