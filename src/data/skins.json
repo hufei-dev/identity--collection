@@ -1,0 +1,194 @@
+[
+  {
+    "id": "gardener-1",
+    "name": "暮色花房",
+    "role": "园丁",
+    "side": "求生者",
+    "rarity": "稀世",
+    "image": "/static/covers/gardener.jpg"
+  },
+  {
+    "id": "gardener-2",
+    "name": "雾中花语",
+    "role": "园丁",
+    "side": "求生者",
+    "rarity": "奇珍",
+    "image": "/static/covers/gardener.jpg"
+  },
+  {
+    "id": "gardener-3",
+    "name": "旧庭散步",
+    "role": "园丁",
+    "side": "求生者",
+    "rarity": "独特",
+    "image": "/static/covers/gardener.jpg"
+  },
+  {
+    "id": "doctor-1",
+    "name": "月下灯塔",
+    "role": "医生",
+    "side": "求生者",
+    "rarity": "稀世",
+    "image": "/static/covers/doctor.jpg"
+  },
+  {
+    "id": "doctor-2",
+    "name": "灰羽信使",
+    "role": "医生",
+    "side": "求生者",
+    "rarity": "奇珍",
+    "image": "/static/covers/doctor.jpg"
+  },
+  {
+    "id": "doctor-3",
+    "name": "白昼巡诊",
+    "role": "医生",
+    "side": "求生者",
+    "rarity": "独特",
+    "image": "/static/covers/doctor.jpg"
+  },
+  {
+    "id": "perfumer-1",
+    "name": "玫瑰秘匣",
+    "role": "调香师",
+    "side": "求生者",
+    "rarity": "稀世",
+    "image": "/static/covers/perfumer.jpg"
+  },
+  {
+    "id": "perfumer-2",
+    "name": "夜色回响",
+    "role": "调香师",
+    "side": "求生者",
+    "rarity": "奇珍",
+    "image": "/static/covers/perfumer.jpg"
+  },
+  {
+    "id": "perfumer-3",
+    "name": "鸢尾清露",
+    "role": "调香师",
+    "side": "求生者",
+    "rarity": "独特",
+    "image": "/static/covers/perfumer.jpg"
+  },
+  {
+    "id": "seer-1",
+    "name": "星盘旅人",
+    "role": "先知",
+    "side": "求生者",
+    "rarity": "稀世",
+    "image": "/static/covers/seer.jpg"
+  },
+  {
+    "id": "seer-2",
+    "name": "银枝预言",
+    "role": "先知",
+    "side": "求生者",
+    "rarity": "奇珍",
+    "image": "/static/covers/seer.jpg"
+  },
+  {
+    "id": "seer-3",
+    "name": "渡鸦来信",
+    "role": "先知",
+    "side": "求生者",
+    "rarity": "独特",
+    "image": "/static/covers/seer.jpg"
+  },
+  {
+    "id": "geisha-1",
+    "name": "绯夜舞宴",
+    "role": "红蝶",
+    "side": "监管者",
+    "rarity": "稀世",
+    "image": "/static/covers/geisha.jpg"
+  },
+  {
+    "id": "geisha-2",
+    "name": "朦月折扇",
+    "role": "红蝶",
+    "side": "监管者",
+    "rarity": "奇珍",
+    "image": "/static/covers/geisha.jpg"
+  },
+  {
+    "id": "geisha-3",
+    "name": "晚灯",
+    "role": "红蝶",
+    "side": "监管者",
+    "rarity": "独特",
+    "image": "/static/covers/geisha.jpg"
+  },
+  {
+    "id": "dream-1",
+    "name": "深海祷歌",
+    "role": "梦之女巫",
+    "side": "监管者",
+    "rarity": "稀世",
+    "image": "/static/covers/dream.jpg"
+  },
+  {
+    "id": "dream-2",
+    "name": "镜下秘仪",
+    "role": "梦之女巫",
+    "side": "监管者",
+    "rarity": "奇珍",
+    "image": "/static/covers/dream.jpg"
+  },
+  {
+    "id": "dream-3",
+    "name": "苍藤",
+    "role": "梦之女巫",
+    "side": "监管者",
+    "rarity": "独特",
+    "image": "/static/covers/dream.jpg"
+  },
+  {
+    "id": "photographer-1",
+    "name": "永夜肖像",
+    "role": "摄影师",
+    "side": "监管者",
+    "rarity": "稀世",
+    "image": "/static/covers/photographer.jpg"
+  },
+  {
+    "id": "photographer-2",
+    "name": "残影银版",
+    "role": "摄影师",
+    "side": "监管者",
+    "rarity": "奇珍",
+    "image": "/static/covers/photographer.jpg"
+  },
+  {
+    "id": "photographer-3",
+    "name": "旧日留影",
+    "role": "摄影师",
+    "side": "监管者",
+    "rarity": "独特",
+    "image": "/static/covers/photographer.jpg"
+  },
+  {
+    "id": "ripper-1",
+    "name": "夜雾礼服",
+    "role": "杰克",
+    "side": "监管者",
+    "rarity": "稀世",
+    "image": "/static/covers/ripper.jpg"
+  },
+  {
+    "id": "ripper-2",
+    "name": "长街剪影",
+    "role": "杰克",
+    "side": "监管者",
+    "rarity": "奇珍",
+    "image": "/static/covers/ripper.jpg"
+  },
+  {
+    "id": "ripper-3",
+    "name": "雨夜访客",
+    "role": "杰克",
+    "side": "监管者",
+    "rarity": "独特",
+    "image": "/static/covers/ripper.jpg"
+  }
+]

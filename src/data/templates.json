@@ -1,0 +1,6 @@
+[
+  {"id":"manor","name":"暗黑庄园","description":"烛光下的暗色金边","cover":"/static/covers/manor.jpg","background":"#201a20","panel":"#2f242c","ink":"#fff0d9","muted":"#cfbca9","accent":"#d6ac6c"},
+  {"id":"paper","name":"复古羊皮纸","description":"泛黄纸页与旧墨迹","cover":"/static/covers/paper.jpg","background":"#eee0be","panel":"#e4d0a6","ink":"#38271d","muted":"#624835","accent":"#8d5a28"},
+  {"id":"pink","name":"简约粉色","description":"柔雾粉与细线框","cover":"/static/covers/pink.jpg","background":"#f8e4e9","panel":"#efccd7","ink":"#4d2935","muted":"#715263","accent":"#a54b6b"},
+  {"id":"white","name":"简约白色","description":"留白与黑色衬线","cover":"/static/covers/white.jpg","background":"#fbfaf6","panel":"#eeeae1","ink":"#282729","muted":"#5f5a54","accent":"#61523e"}
+]
