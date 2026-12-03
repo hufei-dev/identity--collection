@@ -1,0 +1,14 @@
+{
+  "pages": [
+    { "path": "pages/home/index", "style": { "navigationStyle": "custom" } },
+    { "path": "pages/catalog/index", "style": { "navigationStyle": "custom" } },
+    { "path": "pages/filter/index", "style": { "navigationStyle": "custom" } },
+    { "path": "pages/profile/index", "style": { "navigationStyle": "custom" } },
+    { "path": "pages/editor/index", "style": { "navigationBarTitleText": "收号图编辑" } }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarBackgroundColor": "#1a1618",
+    "backgroundColor": "#151215"
+  }
+}
